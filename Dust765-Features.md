@@ -456,7 +456,7 @@ The **Dust765** section is a comprehensive collection of advanced features devel
 ## 📞 Support
 
 For support and more information about Dust765 features:
-- **GitHub**: [ClassicUO Wiki](https://github.com/bittiez/ClassicUO/wiki)
+- **GitHub**: [Dust76 Wiki](https://github.com/dust765/ClassicUO/wiki/Dust765-Features)
 - **Version**: Dust765 Version (as displayed in login)
 
 ---
