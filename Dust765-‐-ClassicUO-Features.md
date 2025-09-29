@@ -1,4 +1,3 @@
-# Dust765 - ClassicUO Features
 
 ## Overview
 
