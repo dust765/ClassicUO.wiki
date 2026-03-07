@@ -17,35 +17,6 @@ Welcome to the Dust765 project - where we don't just break barriers, we oblitera
 3. **Dust765 options**: Click **Dust** (visual/helpers/misc), **765** (macros/automations), or **Mods** (UCC gumps, lines, auto loot, buffbar).
 4. **Configure Options**: Adjust settings as needed.
 5. **Save Settings**: Settings are saved automatically.
-
-## 🗂️ Options Menu (Sidebar)
-
-The Options gump sidebar lists all categories in this order:
-
-| Order | Button | Description |
-|-------|--------|-------------|
-| 1 | General | General game settings |
-| 2 | Sound | Sound and music |
-| 3 | Video | Video and graphics |
-| 4 | Macros | Macro management |
-| 5 | Tooltips | Tooltip settings |
-| 6 | Fonts | Font selection |
-| 7 | Speech | Speech and chat |
-| 8 | Combat & Spells | Combat and spell colors |
-| 9 | Counters | Counter bars |
-| 10 | Infobar | Info bar items |
-| 11 | Action Bar | Action bar |
-| 12 | Containers | Container and grid options |
-| 13 | Experimental | Experimental features |
-| 14 | Ignore List | Opens ignore list |
-| 15 | **Dust** | Dust765 visual and misc options (page 16) |
-| 16 | **765** | Dust765 macros and automations (page 17) |
-| 17 | **Mods** | UCC gumps, lines, auto loot, buffbar (page 18) |
-| 18 | Nameplate Options | Nameplate and overhead |
-| 19 | Cooldowns | Cooldown bar settings |
-| 20 | Grid Container | Grid container options |
-| 21 | Profiles | Profile management |
-
 ---
 
 ## 📋 Table of Contents
