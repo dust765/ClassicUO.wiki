@@ -1,5 +1,3 @@
----
-
 ## 🎨 Art / Hue Changes
 
 ### Visual Modification Features
@@ -33,5 +31,3 @@
 - **Options**: Normal, Stump, Tile
 - **Coloring**: Activation of colors for stump or tile
 - **Custom color** for modified elements
-
----
