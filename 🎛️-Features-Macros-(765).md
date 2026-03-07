@@ -1,0 +1,12 @@
+Toggle macros (enable/disable via macro or chat):
+- **HighlightTileAtRange**: Toggle highlight tiles on range
+- **ToggleTransparentHouses**: Toggle transparent houses
+- **ToggleInvisibleHouses**: Toggle invisible houses
+- **UCCLinesToggleLT**: Toggle UCC Lines LastTarget
+- **UCCLinesToggleHM**: Toggle UCC Lines Hunting Mode
+- **AutoMeditate**: Toggle automed
+- **Using AIBOT**: Toggle usingBot
+- **ToggleECBuffGump**: Toggle EC-like buff gump
+- **ToggleECDebuffGump**: Toggle EC-like debuff gump
+- **ToggleECStateGump**: Toggle EC-like state gump
+- **ToggleModernCooldownBar**: Toggle modern cooldown bar
