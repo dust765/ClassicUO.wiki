@@ -8,6 +8,15 @@ Welcome to the Dust765 project - where we don't just break barriers, we oblitera
 
 [Discord](https://discord.gg/9Vh7aqqX) – We're on our own Discord server, join and have fun!
 
+## 🎮 How to Use
+
+### Feature Activation
+
+1. **Access Options**: Open the Options gump (e.g. from game menu or hotkey).
+2. **Navigate Categories**: Use the sidebar to open **General**, **Sound**, **Video**, **Macros**, **Tooltips**, **Fonts**, **Speech**, **Combat & Spells**, **Counters**, **Infobar**, **Action Bar**, **Containers**, **Experimental**, **Dust**, **765**, **Mods**, **Nameplate Options**, **Cooldowns**, **Grid Container**, or **Profiles**.
+3. **Dust765 options**: Click **Dust** (visual/helpers/misc), **765** (macros/automations), or **Mods** (UCC gumps, lines, auto loot, buffbar).
+4. **Configure Options**: Adjust settings as needed.
+5. **Save Settings**: Settings are saved automatically.
 
 ## 🗂️ Options Menu (Sidebar)
 
@@ -84,3 +93,19 @@ Options are grouped in three tabs: **Dust**, **765**, **Mods**.
 30. [Cooldowns](#cooldowns-page)
 31. [Grid Container](#grid-container-page)
 32. [Profiles](#profiles-page)
+
+## ⚠️ Important Warnings
+
+### Broken Features
+- **WireFrame View**: Currently non-functional
+- **Black Outline Statics**: Currently broken
+
+### Requirements
+- Some features require client restart
+- Certain options depend on other settings being active
+- Check compatibility with your server version
+
+### Performance
+- Visual features may impact FPS
+- Auto loot may cause lag in areas with many items
+- Transparency and invisibility may affect rendering
