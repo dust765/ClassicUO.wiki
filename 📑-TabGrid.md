@@ -1,0 +1,4 @@
+- **Enable TabGrid Gump**: Activates tab grid
+- **Grid Rows**: Number of rows
+- **Number of Tabs**: Number of tabs
+- **List of Tab Names**: Format-defined list of tab names
