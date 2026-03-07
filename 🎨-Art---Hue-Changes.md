@@ -1,5 +1,3 @@
-## 🎨 Art / Hue Changes
-
 ### Visual Modification Features
 
 #### **Color Stealth**
