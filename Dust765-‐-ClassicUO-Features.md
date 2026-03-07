@@ -792,13 +792,6 @@ Chat commands:
 - Transparency and invisibility may affect rendering
 
 ---
-
-## 📞 Support
-
-For support and more information about Dust765 features:
-- **GitHub**: [ClassicUO Wiki](https://github.com/bittiez/ClassicUO/wiki)
-- **Version**: Dust765 Version (as displayed in login)
-
 ---
 
 *This documentation covers the features of the Dust765 section in ClassicUO. For more detailed technical implementation information, consult the source code.*
