@@ -36,3 +36,14 @@
   - Fel Only: Only in Felucca
   - Art ID: Custom art ID
   - Force AoS: Forces AoS art with hue 293
+
+
+Chat commands and options:
+- **-mimic**: Mimic harmful spells 1:1; on beneficial use macro defendSelf/defendParty
+- **Macro SetMimic_PlayerSerial**: Define the player to mimic
+- **-marker X Y**: Place dot and line to X Y on world map; **-marker** to remove
+- **Auto add marker for MapGumps**: Auto add marker for T-Maps etc.
+- **-df**: GreaterHeal cursor; if you or party hit by EB/Explo/FS and condition met, cast gheal (conditions: poisoned + HP < random 65–80; or HP < random 40–70)
+- **-autorange**: Show range depending on archery equipment (configure in autorange.txt)
+- **Always have -autorange ON**: Option to keep autorange always on
+- **Autorange Hue**: Color for autorange display
