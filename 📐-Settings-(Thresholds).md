@@ -1,0 +1,5 @@
+- **Bandies threshold** (diffhits >= )
+- **Bandies when poisoned**: Checkbox
+- **Curepot HP threshold** (diffhits >= )
+- **Healpot HP threshold** (diffhits >= )
+- **Refreshpot Stam threshold** (diffstam >= )
