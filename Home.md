@@ -8,7 +8,6 @@ Welcome to the Dust765 project - where we don't just break barriers, we oblitera
 
 [Discord](https://discord.gg/9Vh7aqqX) – We're on our own Discord server, join and have fun!
 
-# FEATTURES
 
 ## 🗂️ Options Menu (Sidebar)
 
