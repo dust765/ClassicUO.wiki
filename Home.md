@@ -8,6 +8,13 @@ Welcome to the Dust765 project - where we don't just break barriers, we oblitera
 
 [Discord](https://discord.gg/9Vh7aqqX) – We're on our own Discord server, join and have fun!
 
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/489ba169-b1ca-4dca-a2fd-cdb6cdaa7625" />
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/d23750b1-a5e6-413f-98ef-05dd9b941e8b" />
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/eaa2aa84-2492-46d6-9c67-6ae32f4a7cbf" />
+
 ## 🎮 How to Use
 
 ### Feature Activation
