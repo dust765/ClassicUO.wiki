@@ -15,6 +15,9 @@ Welcome to the Dust765 project - where we don't just break barriers, we oblitera
 
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/eaa2aa84-2492-46d6-9c67-6ae32f4a7cbf" />
 
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/8d4ee816-1420-4518-aed5-17fda2899a15" />
+
+
 ## 🎮 How to Use
 
 ### Feature Activation
